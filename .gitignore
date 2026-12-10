@@ -1,0 +1,123 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ===== C / C++ =====
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.exe
+*.out
+*.elf
+*.map
+*.d
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+Makefile.bak
+compile_commands.json
+
+# ===== 编辑器 / IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.clangd/
+.cache/
+
+# ===== 操作系统 =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+
+# ===== EDA（KiCad / Altium / 立创EDA）=====
+*.kicad_prl
+*.kicad_prw
+*.kicad_wks
+*-backups/
+fp-info-cache
+*.PrjPcbStructure
+*.History/
+Project Outputs for */
+*.htm
+*.lnp
+*.dsn
+*.pdsprj
+*.SchDocPreview
+*.PcbDocPreview
+
+# ===== 机械 CAD（FreeCAD / SolidWorks / Fusion）=====
+*.FCStd1
+*.FCStd2
+*.bak
+*.lck
+*.sldprt~
+*.sldasm~
+*.f3d~
+.autosave
+
+# ===== 编译产物与临时文件 =====
+*.tmp
+*.temp
+*.log
+*.bak
+*.orig
+*.rej
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# ===== 数据与媒体（体积大，走 LFS / Release / 外部存储）=====
+*.bag
+*.db3
+*.mcap
+*.pcap
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.pcd
+*.ply
+*.npy
+*.npz
+*.h5
+*.onnx
+*.pth
+*.pt
+
+# ===== 密钥与本机配置（绝对不要提交）=====
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+credentials.json
+configs/local.yaml
+configs/*.local.yaml
+
+# 例外：保留必要的占位文件
+!.gitkeep
+!data/README.md
