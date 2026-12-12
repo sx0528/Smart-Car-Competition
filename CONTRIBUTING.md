@@ -259,7 +259,7 @@ docs 存规则、需求、架构、接口、团队记录、测试、安全和决
 采用简化 Git Flow。分支树是团队约定，实际分支需通过 Git 命令或 GitHub 页面创建。
 
 ```
-main
+master
  ├── develop
  │    ├── feature/power-board-v1
  │    ├── feature/motor-io-board-v1
@@ -281,7 +281,7 @@ main
 
 ## 7.1 分支保护
 
-- main、develop 尽可能启用保护并禁止直接推送。
+- master、develop 尽可能启用保护并禁止直接推送。
 - 合并必须通过 PR；至少一名非作者成员审查。
 - 重要模块由模块负责人或熟悉该模块的成员审查。
 - 若 GitHub 权限不支持保护规则，执行同等人工流程。
@@ -343,11 +343,11 @@ git switch -c release/v0.2-low-speed-drive
 git push -u origin release/v0.2-low-speed-drive
 
 # 4. 发布验收后，将release合并到main
-# 在GitHub发起 Pull Request: release/... -> main
+# 在GitHub发起 Pull Request: release/... -> master
 
 # 5. main发布后打版本标签
-git switch main
-git pull origin main
+git switch master
+git pull origin master
 git tag -a v0.2.0 -m "Low-speed drive milestone"
 git push origin v0.2.0
 
@@ -369,7 +369,7 @@ git push origin v0.2.0
 1. 填写标题、描述，指定非作者审查者；跨模块修改邀请相关负责人。
 1. 创建 PR，等待审查。
 
-日常功能方向：base=develop，compare=feature/...；发布方向：base=main，compare=release/...。
+日常功能方向：base=develop，compare=feature/...；发布方向：base=master，compare=release/...。
 
 ## 8.2 审查意见修改
 
@@ -662,11 +662,11 @@ git switch -c release/v0.1.0
 git push -u origin release/v0.1.0
 ```
 
-Release 阶段原则上冻结新功能，重点做回归、龙芯平台验证、整车集成、规则核查、文档和部署资料整理。验收后创建 PR：base=main，compare=release/v0.1.0。合并后打 Tag：
+Release 阶段原则上冻结新功能，重点做回归、龙芯平台验证、整车集成、规则核查、文档和部署资料整理。验收后创建 PR：base=master，compare=release/v0.1.0。合并后打 Tag：
 
 ```
-git switch main
-git pull origin main
+git switch master
+git pull origin master
 git tag -a v0.1.0 -m "雾境驰援阶段版本 v0.1.0"
 git push origin v0.1.0
 ```
@@ -691,7 +691,7 @@ Release 中的缺陷修复必须同步回 develop。版本号是团队管理建�
 
 # 19. 团队协作纪律
 
-- 禁止直接向 main 推送日常开发内容。
+- 禁止直接向 master 推送日常开发内容。
 - 禁止绕过 PR 审查合并功能。
 - 禁止未经沟通覆盖、删除或强制重写他人共享分支。
 - 禁止将未经测试的硬件设计或控制逻辑描述为已验证。
